@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "hello-lab",
+    "title": "Say hello to the Lab",
+    "summary": "Write a one-line introduction in your own Markdown file.",
+    "minutes": 3,
+    "xp": 10,
+    "level": "Starter",
+    "skills": ["Markdown"],
+    "files": ["practice/<your-username>/hello.md"],
+    "steps": [
+      {
+        "title": "Write your introduction",
+        "body": "Replace the example with a public nickname and one thing you want to learn. Keep your email, phone and location private.",
+        "code": "# Hello, I’m River\n\nI want to learn how to build websites."
+      },
+      {
+        "title": "Check your change",
+        "body": "Select Preview. Check that your heading is larger than the sentence below it."
+      }
+    ],
+    "doneWhen": ["Only your own hello.md changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "share-link",
+    "title": "Share a helpful link",
+    "summary": "Turn a learning resource into a clickable Markdown link.",
+    "minutes": 5,
+    "xp": 15,
+    "level": "Starter",
+    "skills": ["Markdown"],
+    "files": ["practice/<your-username>/resource.md"],
+    "steps": [
+      {
+        "title": "Add one link",
+        "body": "Choose a free resource you used. Put a short title in brackets and its web address in parentheses. Add one sentence about what you learned.",
+        "code": "[Learn HTML](https://developer.mozilla.org/en-US/docs/Learn_web_development)\n\nThis helped me understand headings."
+      },
+      {
+        "title": "Check your change",
+        "body": "Select Preview, then open your link. It should go to the page you described."
+      }
+    ],
+    "doneWhen": ["Only your own resource.md changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "git-note",
+    "title": "Teach a Git command",
+    "summary": "Explain one command with a short code example.",
+    "minutes": 8,
+    "xp": 20,
+    "level": "Starter",
+    "skills": ["Git"],
+    "files": ["practice/<your-username>/git-tip.md"],
+    "steps": [
+      {
+        "title": "Explain a command",
+        "body": "Choose a read-only Git command such as git status or git log. Put it between backticks. Describe what someone should look for in the output.",
+        "code": "Use `git status` to see which files you have changed."
+      },
+      {
+        "title": "Check your change",
+        "body": "Check the Preview tab. The command should stand out from the explanation."
+      }
+    ],
+    "doneWhen": ["Only your own git-tip.md changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "profile-html",
+    "title": "Build a profile card",
+    "summary": "Use HTML to add a heading, a short bio and a link.",
+    "minutes": 10,
+    "xp": 25,
+    "level": "Easy",
+    "skills": ["HTML"],
+    "files": ["practice/<your-username>/card.html"],
+    "steps": [
+      {
+        "title": "Build a small card",
+        "body": "Replace the nickname, the learning goal and the link text. Use only public information. Keep the heading inside the article.",
+        "code": "<article>\n  <h1>River</h1>\n  <p>I am learning HTML.</p>\n  <a href=\"https://developer.mozilla.org/\">My favorite resource</a>\n</article>"
+      },
+      {
+        "title": "Check your change",
+        "body": "Save a local copy as card.html and open it in your browser. Check the heading and try the link."
+      }
+    ],
+    "doneWhen": ["Only your own card.html changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "style-card",
+    "title": "Style a card",
+    "summary": "Use padding, contrast and rounded corners to make a card easier to read.",
+    "minutes": 12,
+    "xp": 30,
+    "level": "Easy",
+    "skills": ["CSS"],
+    "files": ["practice/<your-username>/card.css"],
+    "steps": [
+      {
+        "title": "Choose your colors",
+        "body": "Style the article element. Try changing the spacing and background. Choose a text color you can read easily.",
+        "code": "article {\n  padding: 1rem;\n  color: #241609;\n  background: #fff5dc;\n  border-radius: 12px;\n}"
+      },
+      {
+        "title": "Check your change",
+        "body": "In a local copy of card.html add <link rel=\"stylesheet\" href=\"card.css\" /> above the article. Reload and check the spacing. Submit only the CSS file."
+      }
+    ],
+    "doneWhen": ["Only your own card.css changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "focus-link",
+    "title": "Make a link keyboard friendly",
+    "summary": "Give a link a visible outline when someone tabs to it.",
+    "minutes": 15,
+    "xp": 35,
+    "level": "Easy",
+    "skills": ["Accessibility"],
+    "files": ["practice/<your-username>/focus.css"],
+    "steps": [
+      {
+        "title": "Add a focus style",
+        "body": "Use :focus-visible to show an outline on a link. Choose a color that stands out from the card.",
+        "code": "a:focus-visible {\n  outline: 3px solid #184bc2;\n  outline-offset: 4px;\n}"
+      },
+      {
+        "title": "Check your change",
+        "body": "In your local card.html, link focus.css with a stylesheet tag. Press Tab until the link has a visible outline. Describe your check in the pull request."
+      }
+    ],
+    "doneWhen": ["Only your own focus.css changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "clean-skill",
+    "title": "Clean up a skill",
+    "summary": "Write a JavaScript function that trims extra spaces.",
+    "minutes": 18,
+    "xp": 40,
+    "level": "Medium",
+    "skills": ["JavaScript"],
+    "files": ["practice/<your-username>/skill.js"],
+    "steps": [
+      {
+        "title": "Return a clean skill",
+        "body": "Complete the function with trim() so it removes spaces around a word. Leave spaces inside the skill unchanged.",
+        "code": "export function cleanSkill(value) {\n  // Return the trimmed value here.\n}"
+      },
+      {
+        "title": "Check your change",
+        "body": "In your browser console, paste the function without the word export. Call cleanSkill(\"  Web design  \"). You should get \"Web design\"."
+      }
+    ],
+    "doneWhen": ["Only your own skill.js changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "skill-list",
+    "title": "Remove duplicate skills",
+    "summary": "Use a Set to keep each skill only once.",
+    "minutes": 20,
+    "xp": 45,
+    "level": "Medium",
+    "skills": ["JavaScript"],
+    "files": ["practice/<your-username>/skills.js"],
+    "steps": [
+      {
+        "title": "Build the list",
+        "body": "Trim each string, remove empty strings and use a Set to remove duplicates. Return an array in the original order.",
+        "code": "export function uniqueSkills(skills) {\n  // Map, filter, then use a Set.\n}"
+      },
+      {
+        "title": "Check your change",
+        "body": "Paste the function without export in your browser console. uniqueSkills([\"Git\", \" Git \", \"\", \"CSS\"]) should return [\"Git\", \"CSS\"]."
+      }
+    ],
+    "doneWhen": ["Only your own skills.js changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "skill-check",
+    "title": "Test your function",
+    "summary": "Write a small test that catches a missing edge case.",
+    "minutes": 25,
+    "xp": 50,
+    "level": "Medium",
+    "skills": ["Testing"],
+    "files": ["practice/<your-username>/skills.test.js"],
+    "steps": [
+      {
+        "title": "Add one more example",
+        "body": "Use the skills.js you made in the previous task. Add a second test that covers a list with only spaces. You need Node.js 20 or newer.",
+        "code": "import test from 'node:test';\nimport assert from 'node:assert/strict';\nimport { uniqueSkills } from './skills.js';\n\ntest('removes duplicates', () => {\n  assert.deepEqual(uniqueSkills(['Git', 'Git']), ['Git']);\n});"
+      },
+      {
+        "title": "Check your change",
+        "body": "From your local copy of contribution-lab run node --test practice/<your-username>/skills.test.js. Both tests should pass."
+      }
+    ],
+    "doneWhen": [
+      "Only your own skills.test.js changed",
+      "You ran the check in the guide",
+      "No private details or secrets"
+    ]
+  }
+]

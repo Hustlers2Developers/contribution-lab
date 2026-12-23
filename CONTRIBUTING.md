@@ -3,6 +3,8 @@
 This repository is where Hustlers2Developers contributors prove they can work like a real team member:
 pick an issue, branch, write code with tests, open a pull request, handle review, get merged.
 
+**Here to practice?** Follow [the beginner guide](practice/README.md). The claim and access requirements below apply to Member tasks.
+
 ## 1. Get access and claim a task
 
 1. Apply with GitHub at **contribute.godevelopers.space**.
