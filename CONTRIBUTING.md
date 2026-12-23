@@ -36,12 +36,12 @@ git push -u origin task-42-password-strength
 - Base branch: `main`.
 - The description **must** contain `Closes #<issue-number>` (the template has it ready).
 - Explain what you changed and how you tested it.
-- Request a review from `@Hustlers2Developers/hustlers` if it isn't requested automatically.
+- Request a review from `@goyalvansh4` if it isn't requested automatically.
 
 ## 4. Review
 
 - Reply to every comment. Push fixes as new commits on the same branch; don't open a new PR.
-- Approvals from other contributors don't count: a maintainer must approve.
+- Approvals from other contributors don't count: request approval from @goyalvansh4.
 - New commits after an approval need a fresh approval.
 
 ## 5. Merge and verification
@@ -104,3 +104,10 @@ and an issue never carries both `community-task` and `contribute-task`.
 
 Your profile file goes in [`contributors/`](contributors/README.md); never put email, phone or address there.
 
+
+
+## Review setup for maintainers
+
+The root CODEOWNERS pattern names @goyalvansh4. GitHub uses the version on the PR base branch. After it lands on main, enable **Require review from Code Owners** and **Dismiss stale pull request approvals** for main in Settings → Rules → Rulesets. Check bypass permissions separately. GitHub disallows self-approval, so the sole owner's own PR needs an authorized exception or a second owner.
+
+The `ai-test` label runs [MiniLM](https://huggingface.co/Xenova/all-MiniLM-L6-v2) on the GitHub Actions runner. It compares the changed files and added lines to test descriptions, then runs the two most relevant suites. See the Actions summary for the selection. The full CI suite still runs. The model needs no API key and no code leaves the runner for inference. It uses standard Actions runner time. Remove the label to stop running it on further pushes.

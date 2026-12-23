@@ -1,14 +1,22 @@
-# Practice in your own folder
+# Your first pull request
 
-Start with [Say hello to the Lab](https://contribute.godevelopers.space/community/tasks/hello-lab). You only need a GitHub account and a browser for the first three exercises. No application or issue claim is needed.
+Start with [Say hello to the Lab](https://contribute.godevelopers.space/community/tasks/hello-lab). You only need a GitHub account and a browser.
 
-1. [Fork this repository](https://github.com/Hustlers2Developers/contribution-lab/fork). If you have a fork already, sync its main branch.
-2. Open your fork and choose **Add file → Create new file**. Enter `practice/YOUR-GITHUB-USERNAME/hello.md` using your actual GitHub username.
-3. Write a heading and one sentence about what you want to learn. Keep private details out of this public repository.
-4. Select **Preview**, then **Commit changes**. Create a new branch, for example `practice/hello-lab`.
-5. Open a pull request to this repository’s main branch. Use the title `Say hello to the Lab [task:hello-lab]`. Mention what you checked. Use one task per pull request.
+1. [Fork the Lab](https://github.com/Hustlers2Developers/contribution-lab/fork). If you already have a fork, open it and select **Sync fork**.
+2. In your fork open the root **README.md**, click the pencil and find **Meet the contributors**. Insert one line between `<!-- intros:start -->` and `<!-- intros:end -->`. Sort by GitHub username. Keep all existing lines.
+3. Copy this example. Replace River, YOUR-USERNAME and the sentence with your public name, exact GitHub username and a short introduction.
 
-Create your [Contributor Card](https://contribute.godevelopers.space/community/join) before the merge so your XP goes to the right account. The dashboard awards XP once per task after a maintainer merges your work.
+   ```md
+   - [River](https://github.com/YOUR-USERNAME) — I want to learn how to build websites.
+   ```
+
+4. Choose **Preview**. Check your link and spelling. Keep contact details, addresses and secrets out of your intro. If you already have a line, edit it instead of adding another.
+5. Select **Commit changes** and create a branch named `task/hello-lab`. Choose a verified email connected to GitHub or your GitHub no-reply address. Never put the email in the README.
+6. Select **Contribute → Open pull request**. Target `Hustlers2Developers/contribution-lab` on `main`. Use the title `Say hello to the Lab [task:hello-lab]`. Mention that you checked the preview. Request review from @goyalvansh4.
+
+**After merge** your line appears in this README. GitHub calculates its Contributors list separately from commits on the default branch. Keep your commit attribution intact. GitHub may take time to update the list.
+
+[Create a Contributor Card](https://contribute.godevelopers.space/community/join) before merge to receive XP. The remaining exercises go in `practice/YOUR-USERNAME/`.
 
 ## Learning path
 
@@ -22,6 +30,6 @@ Use [the guides](https://contribute.godevelopers.space/community/tasks) for the 
 
 ## For maintainers
 
-Review the file path against the author's GitHub username, check that the solution is original and matches the guide, and confirm that only one task tag appears. Practice is for Community XP. Member access requires a separate claimed Member issue.
+For introductions verify the README link matches the PR author. For other tasks verify the file path matches the author, check that the solution is original and matches the guide, and confirm that only one task tag appears. Practice is for Community XP. Member access requires a separate claimed Member issue.
 
 The dashboard reads [tasks.json](tasks.json) from main. Keep slugs stable for existing rewards. Review checks, code examples and XP before merging a catalogue change. Run `npm run check` locally.
