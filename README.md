@@ -6,6 +6,8 @@ Ship one reviewed, merged, verified pull request here and you earn **Member** ac
 > Start at **[contribute.godevelopers.space](https://contribute.godevelopers.space)** — apply with GitHub,
 > get approved, then claim a task. Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first PR.
 
+**First time on GitHub?** [Start a three-minute exercise](practice/README.md). No Member application is needed to practice.
+
 ## Two ways to contribute
 
 | | **Member path** | **Community tasks** |
