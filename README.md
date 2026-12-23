@@ -3,10 +3,14 @@
 A small, real web app — sign up, browse members — that you improve one pull request at a time.
 Ship one reviewed, merged, verified pull request here and you earn **Member** access on GoDevelopers.
 
-> Start at **[contribute.godevelopers.space](https://contribute.godevelopers.space)** — apply with GitHub,
-> get approved, then claim a task. Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first PR.
+**First time here?** Add one introduction to this README in about three minutes. [Follow the steps](practice/README.md) or [open the dashboard guide](https://contribute.godevelopers.space/community/tasks/hello-lab). No application or installation needed.
 
-**First time on GitHub?** [Start a three-minute exercise](practice/README.md). No Member application is needed to practice.
+## Meet the contributors
+
+Add one line between the two comments, in alphabetical order by GitHub username. Use a public name and one thing you want to learn. Copy the example from the [guide](practice/README.md).
+
+<!-- intros:start -->
+<!-- intros:end -->
 
 ## Two ways to contribute
 
@@ -58,7 +62,7 @@ test/             node:test suites — run with npm test
 
 ## Ground rules
 
-- One task at a time, claimed through the Contribute workspace.
-- Branch name `task-<issue-number>-short-description`, PR description says `Closes #<issue-number>`.
-- Every change comes with tests, and `npm test` must pass.
-- A maintainer from `@Hustlers2Developers/hustlers` reviews and merges.
+- For your first contribution, edit only your own line and use `[task:hello-lab]` in the PR title.
+- For a Member task, claim one issue in your workspace. Use a branch named `task-<issue-number>-short-description` and include `Closes #<issue-number>` in the PR description.
+- Test code changes. Check the Markdown preview for an introduction.
+- Request review from @goyalvansh4. See [CONTRIBUTING.md](CONTRIBUTING.md) for the review process.

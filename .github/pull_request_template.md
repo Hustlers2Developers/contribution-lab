@@ -1,13 +1,13 @@
 <!--
-Pick ONE and delete the other line:
-- Member path (claimed contribute-task issue): keep "Closes #…" with your issue number.
-- Community task: delete "Closes #…" and put the tag in the PR TITLE, e.g. "Add a footer link [task:footer-link]".
+README intro: include [task:hello-lab] in your title. Delete the issue placeholder.
+Practice: include [task:your-task-slug] in your title.
+Issue: replace the placeholder below with the real issue number.
 -->
 Closes #<issue-number>
 
 ## What I changed
 
 ## How I tested it
-- [ ] `npm run check` passes locally (formatting, tests, contributor profiles)
-- [ ] I added or updated tests for this change (or it is docs/CSS only)
-- [ ] Screenshots attached for visible UI changes
+
+- [ ] I checked my README introduction in Preview, or ran the relevant code tests.
+- [ ] I requested review from @goyalvansh4.

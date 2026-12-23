@@ -13,7 +13,8 @@ test('practice tasks have distinct credits, safe filenames and a check', () => {
     assert.match(task.slug, /^[a-z][a-z0-9-]+$/);
     assert.doesNotMatch(task.slug, /^issue-/);
     assert.equal(task.files.length, 1);
-    assert.match(task.files[0], /^practice\/<your-username>\/[a-z0-9-]+(?:\.test)?\.(md|css|html|js)$/);
+    if (task.slug === 'hello-lab') assert.equal(task.files[0], 'README.md');
+    else assert.match(task.files[0], /^practice\/<your-username>\/[a-z0-9-]+(?:\.test)?\.(md|css|html|js)$/);
     assert.ok(task.steps.length >= 2 && task.steps.every((step) => step.title && step.body));
     assert.ok(task.title && task.summary && task.doneWhen.length && task.skills.length);
     assert.ok(Number.isInteger(task.xp) && task.xp > 0 && task.xp <= 100);

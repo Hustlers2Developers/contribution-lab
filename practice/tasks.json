@@ -2,24 +2,28 @@
   {
     "slug": "hello-lab",
     "title": "Say hello to the Lab",
-    "summary": "Write a one-line introduction in your own Markdown file.",
+    "summary": "Add your name and a one-line introduction to the Lab README.",
     "minutes": 3,
     "xp": 10,
     "level": "Starter",
     "skills": ["Markdown"],
-    "files": ["practice/<your-username>/hello.md"],
+    "files": ["README.md"],
     "steps": [
       {
-        "title": "Write your introduction",
-        "body": "Replace the example with a public nickname and one thing you want to learn. Keep your email, phone and location private.",
-        "code": "# Hello, I’m River\n\nI want to learn how to build websites."
+        "title": "Introduce yourself",
+        "body": "Add one line between <!-- intros:start --> and <!-- intros:end --> in username order. Replace River and the sentence with your public name and what you want to learn. Use your exact GitHub username in the link. Leave other lines untouched. Keep contact details private.",
+        "code": "- [River](https://github.com/<your-username>) — I want to learn how to build websites."
       },
       {
-        "title": "Check your change",
-        "body": "Select Preview. Check that your heading is larger than the sentence below it."
+        "title": "Check the preview",
+        "body": "Select Preview. Does your name link to your GitHub account? Check that you appear once. GitHub calculates contributor credit from merged commits, so choose your verified or GitHub no-reply email when committing."
       }
     ],
-    "doneWhen": ["Only your own hello.md changed", "You ran the check in the guide", "No private details or secrets"]
+    "doneWhen": [
+      "Only your line in README.md changed",
+      "Your name links to your GitHub profile",
+      "You checked the Markdown preview"
+    ]
   },
   {
     "slug": "share-link",
