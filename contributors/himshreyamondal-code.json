@@ -1,5 +1,14 @@
 {
-  "$schema": "./schema.json",
+  "name": "Himshreya Mondal",
+  "designation": "Student developer",
+  "bio": "I build web apps and love clean UI.",
+  "location": { "city": "Bankura", "state": "West Bengal", "country": "India" },
+  "education": { "college": "Dr. B.C Roy Engineering College", "course": "B.Tech", "branch": "CSE", "year": "1" },
+  "goal": "Ship my first open-source PR and land a fullstack developer internship.",
+  "interests": ["Web dev", "Open source"],
+  "techStack": ["JavaScript", "React", "Node.js"],
+  "projects": [{ "name": "ThreadCo", "url": "https://github.com/himshreyamondal-code/ThreadCo", "description": "ThreadCo is not just clothing, it's a statement. Born on the streets of Delhi, built for every city in India." }],
+  "links": {"linkedin": "https://linkedin.com/in/himshreyamondal-code"},
   "github": "himshreyamondal-code",
-  "name": "Himshreya Mondal"
-}
+  "$schema": "./schema.json"
+  }

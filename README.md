@@ -10,6 +10,7 @@ Ship one reviewed, merged, verified pull request here and you earn **Member** ac
 Add one line between the two comments, in alphabetical order by GitHub username. Use a public name and one thing you want to learn. Copy the example from the [guide](practice/README.md).
 
 <!-- intros:start -->
+- [Himshreya Mondal](https://github.com/himshreyamondal-code) — I want to learn how to build websites.
 <!-- intros:end -->
 
 ## Two ways to contribute
