@@ -8,7 +8,7 @@
   "interests": ["Web dev", "Open source"],
   "techStack": ["JavaScript", "React", "Node.js"],
   "projects": [{ "name": "ThreadCo", "url": "https://github.com/himshreyamondal-code/ThreadCo", "description": "ThreadCo is not just clothing, it's a statement. Born on the streets of Delhi, built for every city in India." }],
-  "links": [{"linkedin": "https://linkedin.com/in/himshreyamondal-code"}],
+  "links": {"linkedin": "https://linkedin.com/in/himshreyamondal-code"},
   "github": "himshreyamondal-code",
   "$schema": "./schema.json"
   }
