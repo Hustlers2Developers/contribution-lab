@@ -1,0 +1,4 @@
+a:focus-visible {
+  outline: 3px solid #184bc2;
+  outline-offset: 4px;
+}
