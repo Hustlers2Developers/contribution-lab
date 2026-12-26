@@ -1,3 +1,4 @@
 export function uniqueSkills(skills) {
-  // Map, filter, then use a Set.
+  const normalized = skills.map((skill) => skill.trim()).filter(Boolean);
+  return [...new Set(normalized)];
 }
