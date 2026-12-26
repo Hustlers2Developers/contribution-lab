@@ -16,15 +16,15 @@ Start with [Say hello to the Lab](https://contribute.godevelopers.space/communit
 
 **After merge** your line appears in this README. GitHub calculates its Contributors list separately from commits on the default branch. Keep your commit attribution intact. GitHub may take time to update the list.
 
-[Create a Contributor Card](https://contribute.godevelopers.space/community/join) before merge to receive XP. The remaining exercises go in `practice/YOUR-USERNAME/`.
+Sign in to the dashboard with the same GitHub account to see earned XP. You can [create a Contributor Card](https://contribute.godevelopers.space/community/join) later. Public task pull requests appear on the [Lab timeline](https://contribute.godevelopers.space/contribute#timeline). The remaining exercises go in `practice/YOUR-USERNAME/`.
 
 ## Learning path
 
 | Level | Tasks in order | Time per task |
 | --- | --- | --- |
-| 1 · Markdown | Say hello, share a learning link, teach a Git command | 3–8 min |
-| 2 · HTML and CSS | Build a card, style it, add keyboard focus | 10–15 min |
-| 3 · JavaScript | Clean a skill, remove duplicates, test your function | 18–25 min |
+| 1 · Markdown | Say hello, share a learning link, teach a Git command, make a checklist, write review feedback, explain Git terms | 3–11 min |
+| 2 · HTML and CSS | Build a card, style it, add keyboard focus, build a folding FAQ, label a field, wrap tags | 10–18 min |
+| 3 · JavaScript | Clean a skill, remove duplicates, test your function, count finished tasks, find the next step, test the finish line | 18–30 min |
 
 Use [the guides](https://contribute.godevelopers.space/community/tasks) for the exact filename, checks and title for each exercise. Start the card before its styling exercises. Finish the skills list before its test. For code files run `npm run check` in a local copy with Node 20 or newer before submission. GitHub Actions checks your pull request too.
 

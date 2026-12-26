@@ -70,6 +70,84 @@
     "doneWhen": ["Only your own git-tip.md changed", "You ran the check in the guide", "No private details or secrets"]
   },
   {
+    "slug": "goal-list",
+    "title": "Make a tiny checklist",
+    "summary": "Use Markdown checkboxes to plan two learning goals.",
+    "minutes": 9,
+    "xp": 20,
+    "level": "Starter",
+    "skills": ["Markdown"],
+    "files": ["practice/<your-username>/goals.md"],
+    "steps": [
+      {
+        "title": "Pick two goals",
+        "body": "Replace both examples with one thing you have done and one you want to learn. Leave a space inside the empty box.",
+        "code": "## My next steps\n\n- [x] Open a pull request\n- [ ] Read a code review"
+      },
+      {
+        "title": "Check your work",
+        "body": "Select Preview. You should see one ticked box and one empty box. If you see brackets, check the space after each dash."
+      }
+    ],
+    "doneWhen": [
+      "Only your own goals.md changed",
+      "Two personal learning goals",
+      "One checked and one unchecked item in Preview"
+    ]
+  },
+  {
+    "slug": "review-note",
+    "title": "Write a review tip",
+    "summary": "Show a beginner how to give helpful feedback.",
+    "minutes": 10,
+    "xp": 20,
+    "level": "Starter",
+    "skills": ["Markdown"],
+    "files": ["practice/<your-username>/review.md"],
+    "steps": [
+      {
+        "title": "Write a kind suggestion",
+        "body": "Use a greater-than sign to quote a short example. Add a blank line and explain one specific improvement in your own words. Use an invented example.",
+        "code": "> Click here\n\nCould we use “Read the guide” so people know where the link goes?"
+      },
+      {
+        "title": "Check your work",
+        "body": "In Preview, check that only the example appears inside the quote. Read your suggestion aloud. Is there one clear action?"
+      }
+    ],
+    "doneWhen": [
+      "Only your own review.md changed",
+      "One example in a quote",
+      "A specific suggestion explains why it helps"
+    ]
+  },
+  {
+    "slug": "git-glossary",
+    "title": "Explain two Git terms",
+    "summary": "Build a small reference table for your next pull request.",
+    "minutes": 11,
+    "xp": 25,
+    "level": "Starter",
+    "skills": ["Markdown"],
+    "files": ["practice/<your-username>/glossary.md"],
+    "steps": [
+      {
+        "title": "Complete the table",
+        "body": "Choose two Git terms. Replace the examples with your own definitions and keep the divider row under the headings.",
+        "code": "| Term | In my words |\n| --- | --- |\n| Fork | My copy of a project |\n| Branch | A place for one change |"
+      },
+      {
+        "title": "Check your work",
+        "body": "In Preview, count two columns and two rows below the headings. Check that a friend can understand each definition."
+      }
+    ],
+    "doneWhen": [
+      "Only your own glossary.md changed",
+      "Two correct definitions in your own words",
+      "The preview renders a table"
+    ]
+  },
+  {
     "slug": "profile-html",
     "title": "Build a profile card",
     "summary": "Use HTML to add a heading, a short bio and a link.",
@@ -134,6 +212,80 @@
       }
     ],
     "doneWhen": ["Only your own focus.css changed", "You ran the check in the guide", "No private details or secrets"]
+  },
+  {
+    "slug": "faq-panel",
+    "title": "Build a folding FAQ",
+    "summary": "Use native HTML to reveal an answer without JavaScript.",
+    "minutes": 16,
+    "xp": 35,
+    "level": "Easy",
+    "skills": ["HTML"],
+    "files": ["practice/<your-username>/faq.html"],
+    "steps": [
+      {
+        "title": "Add a question and answer",
+        "body": "Replace the sample question with one you had while learning GitHub. Keep the question inside summary and its answer inside the paragraph.",
+        "code": "<!doctype html>\n<html lang=\"en\">\n  <title>My GitHub question</title>\n  <details>\n    <summary>What is a fork?</summary>\n    <p>A copy of a repository in my account.</p>\n  </details>\n</html>"
+      },
+      {
+        "title": "Check your work",
+        "body": "Save the code as faq.html on your computer and open it in a browser. Press Tab, then Enter twice. The answer should open and close."
+      }
+    ],
+    "doneWhen": [
+      "Only your own faq.html changed",
+      "The question describes the answer",
+      "Enter opens and closes the answer"
+    ]
+  },
+  {
+    "slug": "label-input",
+    "title": "Label a search field",
+    "summary": "Connect a visible label to an input for easier navigation.",
+    "minutes": 17,
+    "xp": 35,
+    "level": "Easy",
+    "skills": ["HTML"],
+    "files": ["practice/<your-username>/search.html"],
+    "steps": [
+      {
+        "title": "Connect the label",
+        "body": "Choose an ID such as skill. Replace both TODO values with that ID. Write your own visible label so the purpose stays clear while typing.",
+        "code": "<!doctype html>\n<html lang=\"en\">\n  <title>Search skills</title>\n  <label for=\"TODO\">Find a skill</label>\n  <input id=\"TODO\" type=\"search\" />\n</html>"
+      },
+      {
+        "title": "Check your work",
+        "body": "Save the code locally as search.html and open it. Click the label. A cursor should appear in the field. Type a word and confirm the label stays visible."
+      }
+    ],
+    "doneWhen": [
+      "Only your own search.html changed",
+      "The label and input share a matching for and id",
+      "Clicking the label focuses the field"
+    ]
+  },
+  {
+    "slug": "wrap-tags",
+    "title": "Make tags fit a phone",
+    "summary": "Wrap a row of skill labels when space runs out.",
+    "minutes": 18,
+    "xp": 40,
+    "level": "Easy",
+    "skills": ["CSS"],
+    "files": ["practice/<your-username>/tags.html"],
+    "steps": [
+      {
+        "title": "Let the row wrap",
+        "body": "Add flex-wrap with the value wrap inside .tags. Pick four skills of your own and keep a gap between them.",
+        "code": "<!doctype html>\n<html lang=\"en\">\n  <title>My skills</title>\n  <style>\n    .tags {\n      display: flex;\n      gap: 8px;\n      max-width: 12rem;\n    }\n  </style>\n  <ul class=\"tags\">\n    <li>JavaScript</li>\n    <li>Writing</li>\n    <li>Testing</li>\n    <li>Design</li>\n  </ul>\n</html>"
+      },
+      {
+        "title": "Check your work",
+        "body": "Save the code as tags.html and open it in a browser. Check that the labels form several rows. Try a wider max-width and compare. Restore 12rem before submitting."
+      }
+    ],
+    "doneWhen": ["Only your own tags.html changed", "No clipped labels at 12rem", "A consistent gap separates rows"]
   },
   {
     "slug": "clean-skill",
@@ -203,6 +355,80 @@
       "Only your own skills.test.js changed",
       "You ran the check in the guide",
       "No private details or secrets"
+    ]
+  },
+  {
+    "slug": "count-done",
+    "title": "Count finished tasks",
+    "summary": "Use an array filter to count completed steps.",
+    "minutes": 26,
+    "xp": 50,
+    "level": "Medium",
+    "skills": ["JavaScript"],
+    "files": ["practice/<your-username>/count.js"],
+    "steps": [
+      {
+        "title": "Count the true values",
+        "body": "Use filter to keep values equal to true, then return the length of the filtered array. Return a number even when the list is empty.",
+        "code": "export function countDone(steps) {\n  // Keep true values and count them.\n}"
+      },
+      {
+        "title": "Check your work",
+        "body": "In the browser console, enter your function without export. countDone([true, false, true]) should give 2. countDone([]) should give 0."
+      }
+    ],
+    "doneWhen": ["Only your own count.js changed", "Only true counts as done", "An empty list returns zero"]
+  },
+  {
+    "slug": "next-step",
+    "title": "Find the next step",
+    "summary": "Find the first unfinished item in an ordered list.",
+    "minutes": 28,
+    "xp": 55,
+    "level": "Medium",
+    "skills": ["JavaScript"],
+    "files": ["practice/<your-username>/next.js"],
+    "steps": [
+      {
+        "title": "Find one title",
+        "body": "Use find to select the first object with done set to false. Return its title. If every step is done, return null.",
+        "code": "export function nextStep(steps) {\n  // Look for a step where done is false.\n}"
+      },
+      {
+        "title": "Check your work",
+        "body": "Enter your function without export in the browser console. nextStep([{title: \"Read\", done: true}, {title: \"Edit\", done: false}]) should give \"Edit\". Try an empty list and an all-done list. Both should return null."
+      }
+    ],
+    "doneWhen": [
+      "Only your own next.js changed",
+      "Returns the first unfinished title",
+      "Returns null when nothing is left"
+    ]
+  },
+  {
+    "slug": "next-step-test",
+    "title": "Test the finish line",
+    "summary": "Protect your guide from looping after the last step.",
+    "minutes": 30,
+    "xp": 60,
+    "level": "Medium",
+    "skills": ["Testing"],
+    "files": ["practice/<your-username>/next.test.js"],
+    "steps": [
+      {
+        "title": "Check an all-done list",
+        "body": "First merge the Find the next step task and sync your fork so next.js is present. With Node.js 20 or newer, add a second test for one completed step. It should return null.",
+        "code": "import test from 'node:test';\nimport assert from 'node:assert/strict';\nimport { nextStep } from './next.js';\n\ntest('an empty guide has no next step', () => {\n  assert.equal(nextStep([]), null);\n});"
+      },
+      {
+        "title": "Check your work",
+        "body": "From the project folder run node --test practice/<your-username>/next.test.js. Check that both tests pass. Temporarily replace null with a string to confirm your test fails, then undo that edit."
+      }
+    ],
+    "doneWhen": [
+      "Only your own next.test.js changed",
+      "Two passing tests",
+      "One test covers a nonempty list with every step done"
     ]
   }
 ]
