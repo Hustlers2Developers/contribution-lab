@@ -1,3 +1,3 @@
 export function nextStep(steps) {
-  // Look for a step where done is false.
+  return steps.find((step) => step.done === false)?.title ?? null;
 }

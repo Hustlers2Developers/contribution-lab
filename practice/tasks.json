@@ -134,7 +134,7 @@
       {
         "title": "Complete the table",
         "body": "Choose two Git terms. Replace the examples with your own definitions and keep the divider row under the headings.",
-        "code": "| Term | In my words |\n| --- | --- |\n| Fork | My copy of a project |\n| Branch | A place for one change |"
+        "code": "| Term | In my words |\n| --- | --- |\n| Fork | My copy of a project |\n| Branch | An independent line of work that can contain many commits |"
       },
       {
         "title": "Check your work",
