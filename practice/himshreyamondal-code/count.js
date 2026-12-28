@@ -1,3 +1,3 @@
 export function countDone(steps) {
-  // Keep true values and count them.
+  return steps.filter((done) => done === true).length;
 }

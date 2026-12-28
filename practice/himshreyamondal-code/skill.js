@@ -1,3 +1,3 @@
 export function cleanSkill(value) {
-  // Return the trimmed value here.
+  return value.trim();
 }
