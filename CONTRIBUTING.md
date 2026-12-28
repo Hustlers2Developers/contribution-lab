@@ -16,15 +16,17 @@ Only issues labelled `contribute-task` count. Don't start work on an issue you h
 
 ## 2. Do the work
 
+Replace `river-dev` with your GitHub username and `42` with your claimed issue number.
+
 ```bash
 git checkout main
-git pull
-git checkout -b task-42-password-strength     # task-<issue-number>-<short-description>
+git pull --ff-only origin main
+git checkout -b river-dev-task-42
 # make your change + add tests
 npm test
 git add -A
 git commit -m "feat: require stronger passwords on signup (#42)"
-git push -u origin task-42-password-strength
+git push -u origin river-dev-task-42
 ```
 
 - Keep the change focused on the issue. No drive-by refactors.
@@ -94,7 +96,7 @@ Small, guided tasks work differently from `contribute-task` issues. Every one ha
 | Who | The first merged PR completes it | Everyone can do it (XP once per person) |
 | PR | Description says `Closes #<issue>` | Title contains `[task:<slug>]` |
 
-1. Fork this repository (no collaborator access needed) and branch: `git checkout -b task/<short-name>`.
+1. Fork this repository and sync `main`. From `main`, create a branch named `<username>-<task-slug>` for practice or `<username>-issue-<number>` for a community issue. Use your actual GitHub username, for example `river-dev-share-link`. Each task gets a separate PR. Keep review fixes on its original branch.
 2. Follow the task's guide. Run `npm run check` before you push.
 3. Open the PR as shown above.
 4. When a maintainer merges it, the XP lands on your Contributor Card automatically.

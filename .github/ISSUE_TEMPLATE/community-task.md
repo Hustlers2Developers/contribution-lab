@@ -28,6 +28,6 @@ How the contributor knows it works.
 
 ### How to complete
 No claim needed: anyone can pick this up. The full guide (setup, steps, PR) is on the GoDevelopers Community.
-1. Fork, branch, follow the steps above, run `npm run check`.
+1. Fork, sync main, create `<github-username>-issue-<number>` from main, follow the steps above and run `npm run check`.
 2. Open a PR that says `Closes #<this issue>` in the description.
 3. When a maintainer merges it, the XP lands on your Contributor Card. The first merged PR completes the task.

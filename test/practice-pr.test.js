@@ -1,0 +1,43 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { verifyPractice } from '../scripts/practice-pr.js';
+
+const tasks = JSON.parse(readFileSync(new URL('../practice/tasks.json', import.meta.url), 'utf8'));
+const file = 'practice/river-dev/resource.md';
+const pr = {
+  title: 'Link [task:share-link]',
+  user: { login: 'river-dev' },
+  base: { ref: 'main' },
+  head: { ref: 'river-dev-share-link' },
+};
+const check = (fields = {}, opts = {}) =>
+  verifyPractice({ tasks, pr: { ...pr, ...fields }, repository: 'org/lab', files: [file], added: [file], ...opts });
+
+test('every practice task has an independent author branch, tag and file', () => {
+  for (const { slug, files } of tasks) {
+    const path = files[0].replace('<your-username>', pr.user.login);
+    check({ title: `[task:${slug}]`, head: { ref: 'river-dev-' + slug } }, { files: [path], added: [path] });
+  }
+  check({ head: { ref: 'task/share-link' } }, { legacy: true });
+  for (const ref of ['main', 'river-dev-hello-lab', 'other-share-link', 'task/share-link', 'river-dev-share-link-2'])
+    assert.throws(() => check({ head: { ref } }), /river-dev-share-link/);
+  assert.throws(() => check({ base: { ref: 'other' } }), /main/);
+});
+
+test('reject mixed tasks, repeated awards, and missing or incorrect tags', () => {
+  assert.throws(() => check({ title: pr.title + ' [task:goal-list]' }), /one task/);
+  assert.throws(() => check({ body: 'Fixes Org/Lab#19' }), /one task/);
+  assert.throws(() => check({ title: 'Closes #2', body: 'Fixes #3' }), /one task/);
+  assert.throws(() => check({ title: 'My first change' }), /title/);
+  assert.throws(() => check({ title: '[task:unknown]' }), /Unknown/);
+  assert.throws(() => check({}, { files: [file, 'README.md'] }), /Only change/);
+  assert.throws(() => check({}, { files: ['practice/other/resource.md'] }), /Only change/);
+  assert.throws(() => check({}, { added: [] }), /already/);
+});
+
+test('allow unrelated maintenance, issue fixes and other repository links', () => {
+  check({ title: 'Update docs' }, { files: ['README.md', 'practice/tasks.json'] });
+  check({ title: 'Fixes #9' }, { files: ['src/index.js'] });
+  check({ body: 'Closes other/lab#2' });
+});

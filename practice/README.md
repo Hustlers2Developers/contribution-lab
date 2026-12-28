@@ -3,7 +3,7 @@
 Start with [Say hello to the Lab](https://contribute.godevelopers.space/community/tasks/hello-lab). You only need a GitHub account and a browser.
 
 1. [Fork the Lab](https://github.com/Hustlers2Developers/contribution-lab/fork). If you already have a fork, open it and select **Sync fork**.
-2. In your fork open the root **README.md**, click the pencil and find **Meet the contributors**. Insert one line between `<!-- intros:start -->` and `<!-- intros:end -->`. Sort by GitHub username. Keep all existing lines.
+2. Select **main** in your fork. Open the root **README.md**, click the pencil and find **Meet the contributors**. Insert one line between `<!-- intros:start -->` and `<!-- intros:end -->`. Sort by GitHub username. Keep all existing lines.
 3. Copy this example. Replace River, YOUR-USERNAME and the sentence with your public name, exact GitHub username and a short introduction.
 
    ```md
@@ -11,8 +11,19 @@ Start with [Say hello to the Lab](https://contribute.godevelopers.space/communit
    ```
 
 4. Choose **Preview**. Check your link and spelling. Keep contact details, addresses and secrets out of your intro. If you already have a line, edit it instead of adding another.
-5. Select **Commit changes** and create a branch named `task/hello-lab`. Choose a verified email connected to GitHub or your GitHub no-reply address. Never put the email in the README.
+5. Select **Commit changes** and create a branch named `YOUR-USERNAME-hello-lab`. Replace YOUR-USERNAME with your GitHub login. Choose a verified email connected to GitHub or your GitHub no-reply address. Never put the email in the README.
 6. Select **Contribute → Open pull request**. Target `Hustlers2Developers/contribution-lab` on `main`. Use the title `Say hello to the Lab [task:hello-lab]`. Mention that you checked the preview. Request review from @goyalvansh4.
+
+**One task per pull request.** For example, if your GitHub login is `river-dev`, use these branches and titles.
+
+| Task | Branch | PR title |
+| --- | --- | --- |
+| Introduce yourself | `river-dev-hello-lab` | `Say hello to the Lab [task:hello-lab]` |
+| Share a resource | `river-dev-share-link` | `Share a helpful link [task:share-link]` |
+
+Before starting another task, switch back to **main** and choose **Sync fork**. Create the next task’s branch from there. Check **Files changed** before submitting. Only the current task’s file should appear.
+
+If a reviewer asks for changes, edit the existing PR branch. If you already finished this task, pick the next one on your dashboard. A completed task earns XP once per person.
 
 **After merge** your line appears in this README. GitHub calculates its Contributors list separately from commits on the default branch. Keep your commit attribution intact. GitHub may take time to update the list.
 
