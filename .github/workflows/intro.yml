@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 0
           persist-credentials: false
-      - run: node scripts/check-intro.js
+      - name: Check introductions and one task per practice PR
+        run: node scripts/check-intro.js

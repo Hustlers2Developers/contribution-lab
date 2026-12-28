@@ -19,7 +19,7 @@ Add one line between the two comments, in alphabetical order by GitHub username.
 |---|---|---|
 | What | Issues labelled `contribute-task` | Issues labelled `community-task`, plus repeatable tasks, all at [/community/tasks](https://contribute.godevelopers.space/community/tasks) |
 | Access | Apply, get approved, claim one issue | Anyone: fork and open a PR |
-| PR | Branch `task-<issue>-…`, description `Closes #<issue>` | Description `Closes #<issue>` (repeatable tasks: title contains `[task:<slug>]`) |
+| PR | Branch `<username>-task-<issue>`, description `Closes #<issue>` | Description `Closes #<issue>` (repeatable tasks: title contains `[task:<slug>]`) |
 | Reward | Verified proof → **Member** invitation | XP, badges and the leaderboard on your Contributor Card |
 
 You don't have to become a Member to contribute, and Members can pick community tasks too.
@@ -63,7 +63,8 @@ test/             node:test suites — run with npm test
 
 ## Ground rules
 
+- Start each task on a fresh branch from synced `main`. Use your GitHub login and task slug, for example `river-dev-hello-lab`. Keep review fixes on the same branch.
 - For your first contribution, edit only your own line and use `[task:hello-lab]` in the PR title.
-- For a Member task, claim one issue in your workspace. Use a branch named `task-<issue-number>-short-description` and include `Closes #<issue-number>` in the PR description.
+- For a Member task, claim one issue in your workspace. Use a branch named `<username>-task-<issue-number>` and include `Closes #<issue-number>` in the PR description.
 - Test code changes. Check the Markdown preview for an introduction.
 - Request review from @goyalvansh4. See [CONTRIBUTING.md](CONTRIBUTING.md) for the review process.

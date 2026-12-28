@@ -19,6 +19,6 @@ labels: contribute-task, beginner
 
 ### How to contribute
 1. Claim this task from your GoDevelopers Contribute workspace (one task at a time).
-2. Create a branch named `task-<issue-number>-short-description`.
+2. Create a branch named `<github-username>-task-<issue-number>`.
 3. Open a pull request that says `Closes #<issue-number>` in the description.
 4. Address review feedback until a maintainer approves and merges.
