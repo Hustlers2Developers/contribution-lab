@@ -162,3 +162,8 @@ button:hover {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+.site-footer {
+  padding: 1.5rem 0;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
