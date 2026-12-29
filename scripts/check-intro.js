@@ -1,7 +1,7 @@
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
-import { verifyIntro } from './intro.js';
-import { verifyPractice } from './practice-pr.js';
+import { introductions, verifyIntro } from './intro.js';
+import { verifyPractice, verifyPracticeText } from './practice-pr.js';
 
 const { pull_request: pr } = JSON.parse(readFileSync(process.env.GITHUB_EVENT_PATH, 'utf8'));
 const git = (...args) => execFileSync('git', args, { encoding: 'utf8' });
@@ -28,3 +28,13 @@ const installed = git(
 ).trim();
 const legacy = !installed || Date.parse(pr.created_at) < Number(installed) * 1000;
 verifyPractice({ pr, tasks, files, added, legacy, repository: process.env.GITHUB_REPOSITORY });
+
+// Use the trusted catalogue and the committed Git blob, never a working tree symlink.
+const slug = pr.title.match(/\[task:([a-z0-9-]+)\]/i)?.[1].toLowerCase();
+const task = tasks.find((item) => item.slug === slug);
+if (task) {
+  const login = pr.user.login;
+  const content =
+    slug === 'hello-lab' ? introductions(head).entries.get(login.toLowerCase()) : git('show', 'HEAD:' + files[0]);
+  verifyPracticeText(task, login, content);
+}

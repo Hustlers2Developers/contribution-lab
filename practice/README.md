@@ -25,6 +25,8 @@ Before starting another task, switch back to **main** and choose **Sync fork**. 
 
 If a reviewer asks for changes, edit the existing PR branch. If you already finished this task, pick the next one on your dashboard. A completed task earns XP once per person.
 
+**Verify your work.** Use your own example or solution. An empty file or an unchanged starter fails the PR check. Sign in to the dashboard and choose **Check GitHub** in the task guide. It finds your branch automatically, or you can paste your PR link. The guide only bookmarks your reading position. XP requires the correct files, approval from @goyalvansh4 on your latest commit and a merge into `main`.
+
 **After merge** your line appears in this README. GitHub calculates its Contributors list separately from commits on the default branch. Keep your commit attribution intact. GitHub may take time to update the list.
 
 Sign in to the dashboard with the same GitHub account to see earned XP. You can [create a Contributor Card](https://contribute.godevelopers.space/community/join) later. Public task pull requests appear on the [Lab timeline](https://contribute.godevelopers.space/contribute#timeline). The remaining exercises go in `practice/YOUR-USERNAME/`.

@@ -41,3 +41,15 @@ export function verifyPractice({ pr, files, added, tasks, repository, legacy }) 
   if (path.startsWith('practice/') && !added.includes(path))
     throw new Error('This task file is already on main. Pick the next task, or omit the task tag for maintenance.');
 }
+
+// Read only the submitted text. The check never imports or runs a contributor's solution.
+export function verifyPracticeText(task, login, content) {
+  const normalize = (text) => text.replace(/\s+/g, ' ').trim();
+  if (!content.trim()) throw new Error('Add your solution before submitting this task.');
+  const same = task.steps.some(
+    (step) => step.code && normalize(step.code.replaceAll('<your-username>', login)) === normalize(content),
+  );
+  if (same) throw new Error('This still matches the starter example. Make your own change and push to this PR.');
+  if (task.slug === 'label-input' && /\bTODO\b/.test(content))
+    throw new Error('Replace both TODO values with the same input ID.');
+}
