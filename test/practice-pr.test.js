@@ -59,5 +59,6 @@ test('a personalized intro and a completed label are ready for human review', ()
     );
   verify('hello-lab', '- [River](https://github.com/river-dev) — Learning accessible HTML.');
   assert.throws(() => verify('label-input', '<label for="TODO">Search</label>'), /TODO/);
-  verify('label-input', '<label for="search">Search</label><input id="search" type="search">');
+  assert.throws(() => verify('label-input', "<input type='search' id='TODO'>"), /TODO/);
+  verify('label-input', '<label for="search">Search TODO items</label><input id="search" type="search">');
 });

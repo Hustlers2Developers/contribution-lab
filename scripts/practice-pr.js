@@ -50,6 +50,9 @@ export function verifyPracticeText(task, login, content) {
     (step) => step.code && normalize(step.code.replaceAll('<your-username>', login)) === normalize(content),
   );
   if (same) throw new Error('This still matches the starter example. Make your own change and push to this PR.');
-  if (task.slug === 'label-input' && /\bTODO\b/.test(content))
+  if (
+    task.slug === 'label-input' &&
+    /(?:<label\b[^>]*\sfor|<input\b[^>]*\sid)\s*=\s*(?:"TODO"|'TODO'|TODO(?=[\s>]))/i.test(content)
+  )
     throw new Error('Replace both TODO values with the same input ID.');
 }
