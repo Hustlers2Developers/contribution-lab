@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { verifyPractice } from '../scripts/practice-pr.js';
+import { verifyPractice, verifyPracticeText } from '../scripts/practice-pr.js';
 
 const tasks = JSON.parse(readFileSync(new URL('../practice/tasks.json', import.meta.url), 'utf8'));
 const file = 'practice/river-dev/resource.md';
@@ -40,4 +40,25 @@ test('allow unrelated maintenance, issue fixes and other repository links', () =
   check({ title: 'Update docs' }, { files: ['README.md', 'practice/tasks.json'] });
   check({ title: 'Fixes #9' }, { files: ['src/index.js'] });
   check({ body: 'Closes other/lab#2' });
+});
+
+test('every starter needs a real edit, even after the guide fills in the login', () => {
+  for (const task of tasks) {
+    const starter = task.steps.find((step) => step.code).code.replaceAll('<your-username>', pr.user.login);
+    assert.throws(() => verifyPracticeText(task, pr.user.login, '  ' + starter + '\n'), /starter example/);
+    assert.throws(() => verifyPracticeText(task, pr.user.login, '   '), /solution/);
+  }
+});
+
+test('a personalized intro and a completed label are ready for human review', () => {
+  const verify = (slug, content) =>
+    verifyPracticeText(
+      tasks.find((q) => q.slug === slug),
+      pr.user.login,
+      content,
+    );
+  verify('hello-lab', '- [River](https://github.com/river-dev) — Learning accessible HTML.');
+  assert.throws(() => verify('label-input', '<label for="TODO">Search</label>'), /TODO/);
+  assert.throws(() => verify('label-input', "<input type='search' id='TODO'>"), /TODO/);
+  verify('label-input', '<label for="search">Search TODO items</label><input id="search" type="search">');
 });
