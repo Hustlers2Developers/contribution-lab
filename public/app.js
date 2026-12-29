@@ -30,6 +30,12 @@ async function loadMembers() {
   const { members } = await response.json();
   list.replaceChildren(...members.map(memberItem));
   count.textContent = `${members.length} ${members.length === 1 ? 'member' : 'members'}`;
+  if (members.length === 0) {
+   const empty = document.createElement('li');
+   empty.className = 'muted';
+   empty.textContent = 'No members yet. Be the first to join the circle!';
+   list.replaceChildren(empty);
+ }
 }
 
 form.addEventListener('submit', async (event) => {
