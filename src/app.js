@@ -15,6 +15,20 @@ const CONTENT_TYPES = {
   '.js': 'text/javascript; charset=utf-8',
   '.svg': 'image/svg+xml',
 };
+function normaliseSkills(skills) {
+  const list = Array.isArray(skills) ? skills : String(skills || '').split(',');
+  const seen = new Set();
+  const result = [];
+  for (const item of list) {
+    const skill = String(item).trim();
+    const key = skill.toLowerCase();
+    if (skill && !seen.has(key)) {
+      seen.add(key);
+      result.push(skill);
+    }
+  }
+  return result;
+}
 
 /** Builds the request handler. A fresh store per app keeps tests isolated. */
 export function createApp({ store = new MemberStore() } = {}) {
@@ -68,7 +82,7 @@ export function createApp({ store = new MemberStore() } = {}) {
       // No await between the final check and insert in this single-process store.
       const race = conflict(email, username);
       if (race) return race;
-      const member = store.add({ name: name.normalize('NFC'), email, username, skills, passwordHash });
+      const member = store.add({ name: name.normalize('NFC'), email, username, skills: normaliseSkills(skills), passwordHash });
       return { status: 201, body: { member } };
     },
   };
