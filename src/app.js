@@ -13,6 +13,20 @@ const CONTENT_TYPES = {
   '.js': 'text/javascript; charset=utf-8',
   '.svg': 'image/svg+xml',
 };
+function normaliseSkills(skills) {
+  const list = Array.isArray(skills) ? skills : String(skills || '').split(',');
+  const seen = new Set();
+  const result = [];
+  for (const item of list) {
+    const skill = String(item).trim();
+    const key = skill.toLowerCase();
+    if (skill && !seen.has(key)) {
+      seen.add(key);
+      result.push(skill);
+    }
+  }
+  return result;
+}
 
 /** Builds the request handler. A fresh store per app keeps tests isolated. */
 export function createApp({ store = new MemberStore() } = {}) {
@@ -36,7 +50,7 @@ export function createApp({ store = new MemberStore() } = {}) {
         return { status: 409, body: { error: 'Username taken', errors: { username: 'This username is taken.' } } };
       }
 
-      const member = store.add({ ...input, passwordHash: await hashPassword(input.password) });
+      const member = store.add({ ...input, skills: normaliseSkills(input.skills), passwordHash: await hashPassword(input.password) });
       return { status: 201, body: { member } };
     },
   };

@@ -81,3 +81,7 @@ describe('API', () => {
     assert.equal((await fetch(`${base}/api/nope`)).status, 404);
   });
 });
+  it('cleans up skills', async () => {
+  const res = await signup({ name: 'Ada', email: 'ada2@example.com', username: 'ada-two', password: 'x', skills: [' JS', 'js', 'CSS '] });
+  assert.deepEqual((await res.json()).member.skills, ['JS', 'CSS']);
+});
