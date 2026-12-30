@@ -61,6 +61,10 @@ test/             node:test suites — run with npm test
 | `GET` | `/api/members` | `{ members: [...] }`, newest first. Never includes emails or password hashes. |
 | `POST` | `/api/signup` | Body `{ name, email, username, password, skills? }` → `201 { member }`, `422 { errors }`, `409` if email/username taken |
 
+Send signup data as an `application/json` object up to 16 KiB. The server returns `400` for malformed JSON, `413` for oversized data and `415` for other media types. A `429` response includes `Retry-After` in seconds. Check the member list before resubmitting if a response is lost.
+
+The demo allows 12 signup attempts per minute per socket address and up to four concurrent password hashes. The limits and members reset on restart. For a shared deployment, enforce per-client limits at the trusted proxy and use shared storage with unique email and username indexes.
+
 ## Ground rules
 
 - Start each task on a fresh branch from synced `main`. Use your GitHub login and task slug, for example `river-dev-hello-lab`. Keep review fixes on the same branch.

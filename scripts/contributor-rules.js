@@ -42,12 +42,19 @@ const CODING_HOSTS = {
 const PATH_PREFIXES = new Set(['u', 'user', 'users', 'profile', 'profiles', 'contests']);
 
 const isObject = (v) => Boolean(v) && typeof v === 'object' && !Array.isArray(v);
-const str = (v) => (typeof v === 'string' ? v.trim() : '');
+const str = (v) =>
+  typeof v === 'string'
+    ? v
+        .normalize('NFC')
+        .replace(/[\p{Bidi_Control}\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f]/gu, '')
+        .trim()
+    : '';
 
 export function isHttpsUrl(value, hosts) {
   try {
+    if (value.length > 2048 || !/^https:\/\//i.test(value) || /[\s\\\p{Cc}\p{Bidi_Control}]/u.test(value)) return false;
     const url = new URL(value);
-    if (url.protocol !== 'https:') return false;
+    if (url.protocol !== 'https:' || url.username || url.password) return false;
     if (!hosts) return true;
     const host = url.hostname.replace(/^www\./, '');
     return hosts.some((h) => host === h || host.endsWith(`.${h}`));
