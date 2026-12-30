@@ -82,7 +82,7 @@ export function createApp({ store = new MemberStore() } = {}) {
       // No await between the final check and insert in this single-process store.
       const race = conflict(email, username);
       if (race) return race;
-      const member = store.add({ name: name.normalize('NFC'), email, username, skills, passwordHash });
+      const member = store.add({ name: name.normalize('NFC'), email, username, skills: normaliseSkills(skills), passwordHash });
       return { status: 201, body: { member } };
     },
   };
