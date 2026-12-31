@@ -34,6 +34,14 @@ function memberItem(member) {
   details.append(name, handle);
   if (skills.childElementCount) details.append(skills);
   item.append(initials, details);
+  const joined = document.createElement('small');
+  joined.className = 'muted';
+  joined.textContent = `Joined ${new Date(member.joinedAt).toLocaleDateString(undefined, {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+  })}`;
+  details.append(joined);
   return item;
 }
 
